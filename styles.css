@@ -1,0 +1,9 @@
+/* compact timeline styling */
+:root{--bg:#f7f9fb;--panel:#fff;--accent:#0b6aff}
+body{margin:0;font-family:system-ui,Arial,sans-serif;background:var(--bg);color:#111}
+.site-header{text-align:center;padding:20px;background:linear-gradient(135deg,#0b6aff 0%, #4aa3ff 100%);color:#fff}
+.container{max-width:900px;margin:0 auto;padding:12px}
+.timeline-nav{display:flex;gap:12px;justify-content:center;list-style:none;padding:0;margin:8px 0}
+.timeline-nav a{text-decoration:none;color:#0b6aff;background:#fff;border:1px solid #ddd;padding:6px 10px;border-radius:6px}
+.panel{background:var(--panel);border:1px solid #e5e5e5;border-radius:8px;padding:16px;margin:12px 0}
+@media (max-width:600px){.timeline-nav{flex-wrap:wrap}.panel{padding:12px}}
